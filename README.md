@@ -1,4 +1,4 @@
-# 1×3 Packet Router — RTL Design, Lint & ASIC Synthesis Flow
+# 1×3 Packet Router - RTL Design, Lint & ASIC Synthesis Flow
 
 Synthesizable **1×3 Packet Router** designed in Verilog HDL and verified across the complete front-end ASIC design flow: functional verification (**ModelSim**), static RTL linting (**Synopsys VC SpyGlass**), and gate-level synthesis (**Synopsys Design Compiler**, `lsi_10k` library).
 
