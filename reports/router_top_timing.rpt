@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : router_top
+Version: X-2025.06
+Date   : Thu Nov 26 10:25:44 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: lsi_10k
+Wire Load Model Mode: top
+
+  Startpoint: FIFO_1/rptr_reg[2]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: FIFO_1/counter_reg[4]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: clock
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  FIFO_1/rptr_reg[2]/CP (FD1P)             0.00       0.00 r
+  FIFO_1/rptr_reg[2]/Q (FD1P)              1.75       1.75 f
+  U1988/Z (NR2P)                           0.82       2.57 r
+  U3299/Z (AN2P)                           0.83       3.40 r
+  U1789/Z (IVDAP)                          1.08       4.47 r
+  U2178/Z (AO2P)                           0.42       4.90 f
+  U1902/Z (ND4)                            0.79       5.69 r
+  U1901/Z (AN2P)                           0.90       6.59 r
+  U1899/Z (ND2P)                           0.43       7.02 f
+  U2184/Z (NR2P)                           1.07       8.09 r
+  U1944/Z (ND2)                            0.22       8.31 f
+  U1941/Z (ND4)                            0.79       9.10 r
+  FIFO_1/counter_reg[4]/D (FDS2)           0.00       9.10 r
+  data arrival time                                   9.10
+
+  clock clock (rise edge)                 10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  FIFO_1/counter_reg[4]/CP (FDS2)          0.00      10.00 r
+  library setup time                      -0.90       9.10
+  data required time                                  9.10
+  -----------------------------------------------------------
+  data required time                                  9.10
+  data arrival time                                  -9.10
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1

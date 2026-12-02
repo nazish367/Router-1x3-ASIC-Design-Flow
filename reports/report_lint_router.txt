@@ -1,0 +1,322 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : X-2025.06 -- May 29, 2025
+
+  Report Info
+    Created : Nov 26, 2026  10:02:56
+
+    TopLevelModule: router_top
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  DESIGN_READ       DESIGN           0         0         1         0
+  LANGUAGE_CHECK    CODING           0         0         7         1
+  STRUCTURAL_CHECK  CODING           0         0         1        14
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         9        15
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  warning   DESIGN_READ       DB_CANT_LOAD             1
+  warning   LANGUAGE_CHECK    STARC05-2.11.3.1         3
+  warning   LANGUAGE_CHECK    W528                     4
+  warning   STRUCTURAL_CHECK  STARC05-2.5.1.2          1
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML       14
+  --------  -----             -------------------  -----
+  Total                                               24
+
+
+
+  -----------------------------------------------------------------------------
+  DB_CANT_LOAD  (1 warning/0 waived)
+  -----------------------------------------------------------------------------
+  Tag            : DB_CANT_LOAD
+  Violation      : DESIGN:1
+  MessageContent : Invalid link library file specified. Cannot load link library './/'
+
+
+  -----------------------------------------------------------------------------
+  STARC05-2.11.3.1  (3 warnings/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.11.3.1
+  Description   : Combinational and sequential parts of an FSM '[Module_Name].[Signal]' described in same always block
+  Violation     : Lint:20
+  Goal          : lint_rtl
+  Module        : router_sync
+  FileName      : ./../../Router1X3/rtl/router_sync.v
+  LineNumber    : 78
+  Statement     : else if(count0==5'd29)begin
+  Module_Name   : router_sync
+  Signal        : count0
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.11.3.1
+  Description   : Combinational and sequential parts of an FSM '[Module_Name].[Signal]' described in same always block
+  Violation     : Lint:21
+  Goal          : lint_rtl
+  Module        : router_sync
+  FileName      : ./../../Router1X3/rtl/router_sync.v
+  LineNumber    : 98
+  Statement     : else if(count1==5'd29)begin
+  Module_Name   : router_sync
+  Signal        : count1
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.11.3.1
+  Description   : Combinational and sequential parts of an FSM '[Module_Name].[Signal]' described in same always block
+  Violation     : Lint:22
+  Goal          : lint_rtl
+  Module        : router_sync
+  FileName      : ./../../Router1X3/rtl/router_sync.v
+  LineNumber    : 118
+  Statement     : else if(count2==5'd29)begin
+  Module_Name   : router_sync
+  Signal        : count2
+
+  -----------------------------------------------------------------------------
+  STARC05-2.5.1.2  (1 warning/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                     : STARC05-2.5.1.2
+  Description             : Tristate buffer '[Signal]' has logic in enable condition. [Hierarchy: '[DesignObjHierarchy]']
+  Violation               : Lint:1
+  Goal                    : lint_rtl
+  FileName                : ./../../Router1X3/rtl/router_fifo.v
+  LineNumber              : 79
+  Statement               : assign data_out= tri_enb?data_out_reg:8'bZ;
+  Signal                  : data_out[7:0]
+  Module                  : router_fifo
+  DesignObjHierarchy      : FIFO_0
+  DrivenByObj
+    SignalInfo
+      DesignSignalName     : FIFO_0/resetn
+      FileName             : ./../../Router1X3/rtl/router_fifo.v
+      LineNumber           : 6
+
+  -----------------------------------------------------------------------------
+  W528  (4 warnings/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : W528
+  Description   : Variable '[VariableName]'[ExprSize] set but not read.[Hierarchy: '[HIERARCHY]']
+  Violation     : Lint:16
+  Goal          : lint_rtl
+  Module        : router_top
+  FileName      : ./../../Router1X3/rtl/router_top.v
+  LineNumber    : 93
+  Statement     : .err(err),
+  VariableName  : err
+  ExprSize      : 
+  HIERARCHY     : :router_top
+  -----------------------------------------------------------------------------
+  Tag           : W528
+  Description   : Variable '[VariableName]'[ExprSize] set but not read.[Hierarchy: '[HIERARCHY]']
+  Violation     : Lint:17
+  Goal          : lint_rtl
+  Module        : router_top
+  FileName      : ./../../Router1X3/rtl/router_top.v
+  LineNumber    : 69
+  Statement     : .vld_out_0(vld_out_0),
+  VariableName  : vld_out_0
+  ExprSize      : 
+  HIERARCHY     : :router_top
+  -----------------------------------------------------------------------------
+  Tag           : W528
+  Description   : Variable '[VariableName]'[ExprSize] set but not read.[Hierarchy: '[HIERARCHY]']
+  Violation     : Lint:18
+  Goal          : lint_rtl
+  Module        : router_top
+  FileName      : ./../../Router1X3/rtl/router_top.v
+  LineNumber    : 70
+  Statement     : .vld_out_1(vld_out_1),
+  VariableName  : vld_out_1
+  ExprSize      : 
+  HIERARCHY     : :router_top
+  -----------------------------------------------------------------------------
+  Tag           : W528
+  Description   : Variable '[VariableName]'[ExprSize] set but not read.[Hierarchy: '[HIERARCHY]']
+  Violation     : Lint:19
+  Goal          : lint_rtl
+  Module        : router_top
+  FileName      : ./../../Router1X3/rtl/router_top.v
+  LineNumber    : 71
+  Statement     : .vld_out_2(vld_out_2),
+  VariableName  : vld_out_2
+  ExprSize      : 
+  HIERARCHY     : :router_top
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (14 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_fsm.v
+  LineNumber          : 45
+  Statement           : if(!resetn) state<=DECODE_ADDRESS;
+  Signal              : resetn
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:3
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_sync.v
+  LineNumber          : 74
+  Statement           : else if(!vld_out_0 || read_enb_0)begin
+  Signal              : read_enb_0
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:4
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_sync.v
+  LineNumber          : 94
+  Statement           : else if(!vld_out_1 || read_enb_1)begin
+  Signal              : read_enb_1
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:5
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_sync.v
+  LineNumber          : 114
+  Statement           : else if(!vld_out_2 || read_enb_2)begin
+  Signal              : read_enb_2
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:6
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_fsm.v
+  LineNumber          : 67
+  Statement           : else if(!fifo_full && !pkt_valid)next_state=LOAD_PARITY;
+  Signal              : pkt_valid
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:7
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 12
+  Statement           : output valid_out_0,
+  Signal              : valid_out_0
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:8
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 13
+  Statement           : output valid_out_1,
+  Signal              : valid_out_1
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:9
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 14
+  Statement           : output valid_out_2,
+  Signal              : valid_out_2
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:10
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 15
+  Statement           : output error,
+  Signal              : error
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:11
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 16
+  Statement           : output busy);
+  Signal              : busy
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:12
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_fsm.v
+  LineNumber          : 39
+  Statement           : if(!resetn) addr<=2'b00;
+  Signal              : data_in[7:0]
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:13
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 10
+  Statement           : output [7:0]data_out_1,
+  Signal              : data_out_1[7:0]
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:14
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 11
+  Statement           : output [7:0]data_out_2,
+  Signal              : data_out_2[7:0]
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:15
+  Goal                : lint_rtl
+  FileName            : ./../../Router1X3/rtl/router_top.v
+  LineNumber          : 9
+  Statement           : output [7:0]data_out_0,
+  Signal              : data_out_0[7:0]
+  Module              : router_top
+  DesignObjHierarchy  : router_top
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:23
+  Goal          : lint_rtl
+  FileName      : /home2/WBRN34/NazishIslaM/VLSI_RN_ONLINE/Verilog_labs/Router_Lint/script/vcst_rtdb/.internal/spyglass/vc_lint0/router_top/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info

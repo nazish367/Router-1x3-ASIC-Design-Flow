@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : router_top
+Version: X-2025.06
+Date   : Thu Nov 26 10:25:44 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    lsi_10k (File: /home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/lsi_10k.db)
+
+Number of ports:                           43
+Number of nets:                          2687
+Number of cells:                         2272
+Number of combinational cells:           1557
+Number of sequential cells:               586
+Number of macros/black boxes:               0
+Number of buf/inv:                        231
+Number of references:                      49
+
+Combinational area:               3366.000000
+Buf/Inv area:                      422.000000
+Noncombinational area:            4420.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  7786.000000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+router_top                        7786.0000    100.0  3366.0000  4420.0000  0.0000  router_top
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 3366.0000  4420.0000  0.0000
+
+1

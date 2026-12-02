@@ -1,0 +1,117 @@
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/gtech.db'
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/standard.sldb'
+  Loading link library 'lsi_10k'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (router_top)
+Module: router_top, Ports: 43, Input: 14, Output: 29, Inout: 0
+Module: router_top, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module router_top report end. (ELAB-965)
+Elaborated 1 design.
+Current design is now 'router_top'.
+Information: Building the design 'router_fsm'. (HDL-193)
+
+Statistics for case statements in always block in file
+	'../rtl/router_fsm.v'
+===========================================================
+|    Line    |  full/ parallel  |      block location     |
+===========================================================
+|     53     |    auto/auto     | always block at line 51 |
+===========================================================
+
+Inferred memory devices in process in routine 'router_fsm' in file
+	 ../rtl/router_fsm.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|      addr_reg       | Flip-flop |   2   |  Y  | N  | None  | None  | N  |  38  |
+|      state_reg      | Flip-flop |   3   |  Y  | N  | None  | None  | N  |  44  |
+==================================================================================
+Presto compilation completed successfully. (router_fsm)
+Module: router_fsm, Ports: 22, Input: 14, Output: 8, Inout: 0
+Module: router_fsm, Registers: 5, Async set/reset: 0, Sync set/reset: 0
+Information: Module router_fsm report end. (ELAB-965)
+Information: Building the design 'router_sync'. (HDL-193)
+
+Statistics for case statements in always block in file
+	'../rtl/router_sync.v'
+===========================================================
+|    Line    |  full/ parallel  |      block location     |
+===========================================================
+|     43     |    auto/auto     | always block at line 39 |
+===========================================================
+
+Inferred memory devices in process in routine 'router_sync' in file
+	 ../rtl/router_sync.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|  int_addr_reg_reg   | Flip-flop |   2   |  Y  | N  | None  | None  | N  |  29  |
+|     count0_reg      | Flip-flop |   5   |  Y  | N  | None  | None  | N  |  69  |
+|  soft_reset_0_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  |  69  |
+|     count1_reg      | Flip-flop |   5   |  Y  | N  | None  | None  | N  |  89  |
+|  soft_reset_1_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  |  89  |
+|     count2_reg      | Flip-flop |   5   |  Y  | N  | None  | None  | N  | 109  |
+|  soft_reset_2_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  | 109  |
+==================================================================================
+Presto compilation completed successfully. (router_sync)
+Module: router_sync, Ports: 25, Input: 15, Output: 10, Inout: 0
+Module: router_sync, Registers: 20, Async set/reset: 0, Sync set/reset: 0
+Information: Module router_sync report end. (ELAB-965)
+Information: Building the design 'router_register'. (HDL-193)
+
+Inferred memory devices in process in routine 'router_register' in file
+	 ../rtl/router_register.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|      dout_reg       | Flip-flop |   8   |  Y  | N  | None  | None  | N  |  25  |
+|    in_header_reg    | Flip-flop |   8   |  Y  | N  | None  | None  | N  |  41  |
+|     in_fifo_reg     | Flip-flop |   8   |  Y  | N  | None  | None  | N  |  41  |
+|  low_pkt_valid_reg  | Flip-flop |   1   |  N  | N  | None  | None  | N  |  57  |
+|   parity_prev_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  |  70  |
+|   parity_done_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  |  70  |
+|   parity_reg_reg    | Flip-flop |   8   |  Y  | N  | None  | None  | N  |  86  |
+|    in_packet_reg    | Flip-flop |   8   |  Y  | N  | None  | None  | N  | 102  |
+|       err_reg       | Flip-flop |   1   |  N  | N  | None  | None  | N  | 115  |
+==================================================================================
+Presto compilation completed successfully. (router_register)
+Module: router_register, Ports: 29, Input: 18, Output: 11, Inout: 0
+Module: router_register, Registers: 44, Async set/reset: 0, Sync set/reset: 0
+Information: Module router_register report end. (ELAB-965)
+Information: Building the design 'router_fifo'. (HDL-193)
+
+Inferred memory devices in process in routine 'router_fifo' in file
+	 ../rtl/router_fifo.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|   lfd_state_d_reg   | Flip-flop |   1   |  N  | N  | None  | None  | N  |  31  |
+|      wptr_reg       | Flip-flop |   5   |  Y  | N  | None  | None  | N  |  38  |
+|       mem_reg       | Flip-flop |  144  |  Y  | N  | None  | None  | N  |  38  |
+|     counter_reg     | Flip-flop |   7   |  Y  | N  | None  | None  | N  |  59  |
+|      rptr_reg       | Flip-flop |   5   |  Y  | N  | None  | None  | N  |  82  |
+|  data_out_reg_reg   | Flip-flop |   8   |  Y  | N  | None  | None  | N  |  82  |
+|     tri_enb_reg     | Flip-flop |   1   |  N  | N  | None  | None  | N  |  82  |
+==================================================================================
+
+Inferred tri-state devices in process
+	in routine router_fifo line 79 in file
+		'../rtl/router_fifo.v'.
+============================================
+| Register Name |       Type       | Width |
+============================================
+| data_out_tri  | Tri-State Buffer |   8   |
+============================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|  router_fifo/68  |   16   |    7    |      4       |
+|  router_fifo/93  |   16   |    8    |      4       |
+======================================================
+Presto compilation completed successfully. (router_fifo)
+Module: router_fifo, Ports: 24, Input: 14, Output: 10, Inout: 0
+Module: router_fifo, Registers: 171, Async set/reset: 0, Sync set/reset: 0
+Information: Module router_fifo report end. (ELAB-965)
+1

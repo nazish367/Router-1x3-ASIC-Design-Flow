@@ -1,0 +1,36 @@
+ 
+****************************************
+check_design summary:
+Version:     X-2025.06
+Date:        Thu Nov 26 10:24:18 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      4
+    Unconnected ports (LINT-28)                                     4
+
+Cells                                                               8
+    Cells do not drive (LINT-1)                                     8
+
+Nets                                                                4
+    Unloaded nets (LINT-2)                                          4
+--------------------------------------------------------------------------------
+
+Warning: In design 'router_sync', cell 'B_8' does not drive any nets. (LINT-1)
+Warning: In design 'router_sync', cell 'B_9' does not drive any nets. (LINT-1)
+Warning: In design 'router_sync', cell 'B_10' does not drive any nets. (LINT-1)
+Warning: In design 'router_register', cell 'C385' does not drive any nets. (LINT-1)
+Warning: In design 'router_fifo', cell 'C568' does not drive any nets. (LINT-1)
+Warning: In design 'router_fifo', cell 'C579' does not drive any nets. (LINT-1)
+Warning: In design 'router_fifo', cell 'C584' does not drive any nets. (LINT-1)
+Warning: In design 'router_fifo', cell 'C602' does not drive any nets. (LINT-1)
+Warning: In design 'router_top', net 'err' driven by pin 'REG/err' has no loads. (LINT-2)
+Warning: In design 'router_top', net 'vld_out_2' driven by pin 'sync/vld_out_2' has no loads. (LINT-2)
+Warning: In design 'router_top', net 'vld_out_1' driven by pin 'sync/vld_out_1' has no loads. (LINT-2)
+Warning: In design 'router_top', net 'vld_out_0' driven by pin 'sync/vld_out_0' has no loads. (LINT-2)
+Warning: In design 'router_top', port 'valid_out_0' is not connected to any nets. (LINT-28)
+Warning: In design 'router_top', port 'valid_out_1' is not connected to any nets. (LINT-28)
+Warning: In design 'router_top', port 'valid_out_2' is not connected to any nets. (LINT-28)
+Warning: In design 'router_top', port 'error' is not connected to any nets. (LINT-28)
+1
