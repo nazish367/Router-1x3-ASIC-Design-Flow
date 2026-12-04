@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : router_top
+Version: X-2025.06
+Date   : Fri Dec  4 17:53:03 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: lsi_10k
+Wire Load Model Mode: top
+
+  Startpoint: FSM/state_reg[1]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: FIFO_0/mem_reg[14][4]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: clock
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  FSM/state_reg[1]/CP (FD1P)               0.00       0.00 r
+  FSM/state_reg[1]/Q (FD1P)                1.65       1.65 f
+  U1679/Z (ND3)                            1.07       2.72 r
+  U1678/Z (ND3P)                           0.95       3.67 f
+  U2157/Z (AN2P)                           0.94       4.62 f
+  U1908/Z (ND2P)                           0.62       5.24 r
+  U1907/Z (AO7P)                           0.41       5.66 f
+  U2491/Z (AN2P)                           0.94       6.60 f
+  U2548/Z2 (B2I)                           0.97       7.57 f
+  U1773/Z (MUX21L)                         0.83       8.39 r
+  FIFO_0/mem_reg[14][4]/D (FD1)            0.00       8.39 r
+  data arrival time                                   8.39
+
+  clock clock (rise edge)                  6.50       6.50
+  clock network delay (ideal)              0.00       6.50
+  FIFO_0/mem_reg[14][4]/CP (FD1)           0.00       6.50 r
+  library setup time                      -0.80       5.70
+  data required time                                  5.70
+  -----------------------------------------------------------
+  data required time                                  5.70
+  data arrival time                                  -8.39
+  -----------------------------------------------------------
+  slack (VIOLATED)                                   -2.69
+
+
+1

@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : router_top
+Version: X-2025.06
+Date   : Fri Dec  4 17:53:03 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    lsi_10k (File: /home2/WBRN34/NazishIslaM/VLSI_RN_ONLINE/Verilog_labs/Router1X3/lib/lsi_10k.db)
+
+Number of ports:                           43
+Number of nets:                          3067
+Number of cells:                         2454
+Number of combinational cells:           1838
+Number of sequential cells:               616
+Number of macros/black boxes:               0
+Number of buf/inv:                        278
+Number of references:                      48
+
+Combinational area:               3867.000000
+Buf/Inv area:                      553.000000
+Noncombinational area:            4239.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  8106.000000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+router_top                        8106.0000    100.0  3867.0000  4239.0000  0.0000  router_top
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 3867.0000  4239.0000  0.0000
+
+1
